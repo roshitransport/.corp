@@ -383,6 +383,119 @@ footer{background:#120C05;padding:64px 6% 28px;color:#C9B48A}
   .logo-tag{display:none}
   .logo-text{line-height:1}
 }
+
+/* ===================== BOOKING HERO (v3: calm, text-first) ===================== */
+#hero{min-height:0;display:block;padding:108px 6% 80px;background:linear-gradient(180deg,var(--bg-warm) 0%,#F6EFDF 100%);overflow:visible}
+.bh-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:72px;align-items:start}
+.bh-copy{position:sticky;top:118px;padding-top:12px}
+.bh-copy h1{font-size:clamp(2.4rem,4.2vw,3.5rem);font-weight:600;line-height:1.08;margin:18px 0 22px;color:var(--text-heading)}
+.bh-copy h1 .acc{color:var(--gold-deep)}
+.bh-desc{font-size:1.02rem;line-height:1.75;color:var(--text-secondary);max-width:420px}
+.bh-facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:0;margin:44px 0 36px;border-top:1px solid var(--border-gold);padding-top:26px}
+.bh-facts div{padding:0 28px;border-left:1px solid var(--border-gold)}
+.bh-facts div:first-child{padding-left:0;border-left:none}
+.bh-facts dt{font-family:'Oswald',sans-serif;font-size:1.55rem;font-weight:600;color:var(--text-heading);line-height:1.1}
+.bh-facts dd{font-size:.78rem;color:var(--text-secondary);margin-top:6px}
+.bh-call{font-size:.9rem;color:var(--text-secondary)}
+.bh-call a{color:var(--text-heading);font-weight:600;text-decoration:none;border-bottom:1px solid var(--gold-light);padding-bottom:1px;margin-left:4px}
+.bh-call a:hover{color:var(--gold-deep)}
+
+.bh-card{background:var(--white);border:1px solid var(--border);border-radius:16px;padding:34px 40px 30px;box-shadow:0 24px 60px rgba(20,15,5,.08);scroll-margin-top:100px}
+.bh-group{border:none;min-width:0;margin:0 0 26px;padding:0}
+.bh-group legend{display:flex;align-items:center;justify-content:space-between;width:100%;padding:0 0 11px;margin-bottom:18px;border-bottom:1px solid var(--border);font-family:'Montserrat',sans-serif;font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-deep)}
+.bh-link{background:none;border:none;font-family:'Poppins',sans-serif;font-size:.8rem;font-weight:500;letter-spacing:0;text-transform:none;color:var(--text-secondary);cursor:pointer;padding:0;border-bottom:1px solid var(--border)}
+.bh-link:hover{color:var(--gold-deep);border-color:var(--gold-light)}
+.bh-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 18px}
+.field{min-width:0}
+.field.full{grid-column:1/-1}
+.field>label{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-family:'Poppins',sans-serif;font-size:.82rem;font-weight:500;color:var(--text-primary);margin-bottom:7px;letter-spacing:0;text-transform:none}
+.field .opt{font-size:.75rem;font-weight:500;color:var(--text-secondary)}
+#priceWords{color:var(--gold-deep);font-weight:600}
+.field input[type=text],.field input[type=tel],.field input[type=number],.field input[type=date],.field select,.field textarea{width:100%;height:46px;padding:0 15px;border:1px solid #D5D9E0;border-radius:8px;font-family:'Poppins',sans-serif;font-size:.92rem;font-weight:400;color:var(--text-heading);background:var(--white);transition:border-color .2s,box-shadow .2s;appearance:none;-webkit-appearance:none}
+.field textarea{height:auto;min-height:76px;padding:13px 15px;line-height:1.6;resize:vertical}
+.field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236B7280' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;background-size:15px;padding-right:40px;cursor:pointer}
+.field input::placeholder,.field textarea::placeholder{color:#A3A9B5}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--gold-deep);box-shadow:0 0 0 3px rgba(200,145,22,.16)}
+.field.invalid input,.field.invalid select,.field.invalid textarea{border-color:#C2410C;box-shadow:0 0 0 3px rgba(194,65,12,.08)}
+.field .err{display:none;color:#C2410C;font-size:.76rem;margin-top:7px}
+.field.invalid .err{display:block}
+.pfx-wrap{position:relative}
+.pfx-wrap .pfx{position:absolute;left:15px;top:50%;transform:translateY(-50%);font-size:.92rem;font-weight:500;color:var(--text-secondary);pointer-events:none}
+.pfx-wrap input{padding-left:32px!important}
+.pfx-wrap.ph input{padding-left:50px!important}
+.mat-other{display:none;margin-top:10px}
+.mat-other.show{display:block}
+.hint{font-size:.78rem;line-height:1.6;color:var(--text-secondary);margin-top:10px}
+.hint.warn{color:#92400E;background:#FEF6E7;border-left:2px solid var(--gold-light);padding:9px 12px;border-radius:0 6px 6px 0}
+.hint[hidden]{display:none}
+
+.bh-submit{display:block;width:100%;height:54px;border:none;border-radius:8px;background:var(--text-heading);color:#fff;font-family:'Montserrat',sans-serif;font-size:.88rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;transition:background .25s,transform .2s}
+.bh-submit:hover{background:#2E210F;transform:translateY(-1px)}
+.bh-submit:focus-visible{outline:3px solid var(--gold-light);outline-offset:2px}
+.bh-note{font-size:.78rem;color:var(--text-secondary);text-align:center;margin-top:14px}
+.bk-error{display:none;margin-top:16px;font-size:.82rem;font-weight:500;color:#9A3412;background:#FFF4ED;border:1px solid #FED7AA;border-radius:8px;padding:11px 14px}
+.bk-error.show{display:block}
+.bk-status{display:none;margin-top:18px;border-radius:10px;padding:18px 20px;background:#F4FAF6;border:1px solid #BFE3CB}
+.bk-status.show{display:block}
+.bk-status strong{display:block;font-family:'Oswald',sans-serif;font-size:1.02rem;font-weight:600;color:#14532D;margin-bottom:4px}
+.bk-status p{font-size:.82rem;color:var(--text-secondary);margin-bottom:14px}
+.bk-status .row{display:flex;flex-wrap:wrap;gap:10px}
+.bh-btn-sm{display:inline-block;padding:10px 18px;border-radius:8px;background:var(--text-heading);color:#fff;font-family:'Poppins',sans-serif;font-size:.8rem;font-weight:500;text-decoration:none;border:1px solid var(--text-heading);cursor:pointer}
+.bh-btn-sm.ghost{background:transparent;color:var(--text-heading);border-color:#CBD0D8}
+.bh-btn-sm:hover{opacity:.88}
+.bh-step{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:var(--gold-pale-strong);color:var(--gold-deep);font-size:.72rem;font-weight:700;letter-spacing:0;margin-right:10px;flex:none}
+.bh-legend-t{display:inline-flex;align-items:center}
+.bh-sub{font-size:.8rem;color:var(--text-secondary);margin:-6px 0 18px;line-height:1.6}
+.req{color:#C2410C;font-weight:600;margin-left:2px}
+.city-wrap{position:relative}
+.city-wrap .city-type{display:none}
+.city-wrap.typing .city-pick{display:none}
+.city-wrap.typing .city-type{display:block}
+.city-back{display:none;background:none;border:none;padding:0;margin-top:7px;font-family:'Poppins',sans-serif;font-size:.76rem;font-weight:500;color:var(--text-secondary);cursor:pointer;border-bottom:1px solid var(--border)}
+.city-back:hover{color:var(--gold-deep);border-color:var(--gold-light)}
+.city-wrap.typing + .city-back{display:inline-block}
+.bh-review{margin:2px 0 24px}
+.bh-review-h{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px;padding-bottom:11px;border-bottom:1px solid var(--border);font-family:'Montserrat',sans-serif;font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-deep)}
+.bh-review-h span:last-child{font-family:'Poppins',sans-serif;font-size:.76rem;font-weight:500;letter-spacing:0;text-transform:none;color:var(--text-secondary)}
+.wa-phone{border-radius:14px;overflow:hidden;border:1px solid #D5D9E0;box-shadow:0 10px 30px rgba(20,15,5,.08);max-width:440px;margin:0 auto;font-family:'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}
+.wa-head{display:flex;align-items:center;gap:11px;padding:10px 14px;background:#008069;color:#fff}
+.wa-av{width:38px;height:38px;border-radius:50%;background:#E3B209;color:#1A1208;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1rem;flex:none}
+.wa-head b{display:block;font-size:.95rem;font-weight:600;line-height:1.2}
+.wa-head small{display:block;font-size:.72rem;opacity:.85;line-height:1.3}
+.wa-chat{padding:16px 12px 18px;min-height:120px;background-color:#EFEAE2;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120' fill='none' stroke='%23000' stroke-opacity='.045' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='18' cy='20' r='6'/%3E%3Cpath d='M70 14l8 8-8 8-8-8z'/%3E%3Cpath d='M98 58q6-8 12 0t12 0'/%3E%3Crect x='20' y='62' width='14' height='10' rx='2'/%3E%3Cpath d='M58 92l9-9 9 9'/%3E%3Ccircle cx='100' cy='100' r='4'/%3E%3Cpath d='M14 104h16M22 96v16'/%3E%3C/svg%3E")}
+.wa-day{display:table;margin:0 auto 12px;padding:4px 11px;border-radius:7px;background:#FFFFFFE6;color:#54656F;font-size:.7rem;font-weight:500;box-shadow:0 1px 1px rgba(11,20,26,.08)}
+.wa-bubble{position:relative;margin-left:auto;max-width:94%;width:fit-content;background:#D9FDD3;border-radius:8px 0 8px 8px;padding:7px 9px 6px 10px;box-shadow:0 1px 1px rgba(11,20,26,.13);color:#111B21}
+.wa-bubble::after{content:'';position:absolute;top:0;right:-7px;width:8px;height:13px;background:#D9FDD3;clip-path:polygon(0 0,0 100%,100% 0)}
+.wa-text{font-size:.875rem;line-height:1.5;white-space:pre-wrap;word-break:break-word}
+.wa-text b{font-weight:700}
+.wa-text i{font-style:italic;color:#4B5B64}
+.wa-text .ph{color:#8696A0}
+.wa-meta{display:flex;justify-content:flex-end;align-items:center;gap:3px;margin-top:2px;font-size:.66rem;color:#667781}
+.wa-meta svg{width:16px;height:11px}
+.wa-foot{display:flex;align-items:center;gap:9px;padding:8px 10px;background:#F0F2F5}
+.wa-foot span{flex:1;padding:8px 14px;border-radius:20px;background:#fff;font-size:.78rem;color:#8696A0}
+.wa-foot i{width:34px;height:34px;border-radius:50%;background:#00A884;display:flex;align-items:center;justify-content:center;flex:none}
+.wa-foot svg{width:16px;height:16px;fill:#fff}
+
+@media(max-width:1080px){
+  .bh-inner{grid-template-columns:1fr;gap:40px}
+  .bh-copy{position:static;padding-top:0}
+  .bh-desc{max-width:560px}
+  .bh-facts{margin:30px 0 24px}
+}
+@media(max-width:640px){
+  #hero{padding:96px 5% 56px}
+  .bh-inner{gap:26px}
+  .bh-copy h1{margin:12px 0 12px;font-size:2.1rem}
+  .bh-desc{font-size:.92rem;line-height:1.65}
+  .bh-facts,.bh-call{display:none}
+  .bh-card{padding:28px 20px 26px;border-radius:14px}
+  .bh-grid{grid-template-columns:1fr;gap:20px}
+  .bh-group{margin-bottom:28px}
+}
+nav.main-nav a{white-space:nowrap}
+@media(max-width:1320px){nav.main-nav a{padding:8px 9px;font-size:.79rem}.header-social{display:none}}
+@media(max-width:1000px) and (min-width:861px){nav.main-nav a{padding:8px 6px;font-size:.74rem}.header-cta .btn-outline{display:none}}
 </style>
 </head>
 <body>
@@ -418,6 +531,9 @@ footer{background:#120C05;padding:64px 6% 28px;color:#C9B48A}
 <symbol id="i-info" viewBox="0 0 24 24"><path d="M12 11V16M12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12C21 16.9706 16.9706 21 12 21ZM12.0498 8V8.1L11.9502 8.1002V8H12.0498Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 <symbol id="i-compass" viewBox="0 0 24 24"><path d="M3 12C3 16.9706 7.02944 21 12 21C16.9706 21 21 16.9706 21 12C21 7.02944 16.9706 3 12 3C7.02944 3 3 7.02944 3 12Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M10.5 10.5L16 8L13.5 13.5L8 16L10.5 10.5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 <symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 21V15.6871M4 15.6871C9.81818 11.1377 14.1818 20.2363 20 15.6869V4.31347C14.1818 8.86284 9.81818 -0.236103 4 4.31327V15.6871Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+<symbol id="i-facebook" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></symbol>
+<symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></symbol>
 </defs>
 </svg>
 
@@ -431,6 +547,7 @@ footer{background:#120C05;padding:64px 6% 28px;color:#C9B48A}
     </div>
   </a>
   <nav class="main-nav">
+    <a href="#booking">Book a Load</a>
     <a href="#join-network">Join Network</a>
     <a href="#services">Services</a>
     <a href="#routes">Routes</a>
@@ -440,12 +557,12 @@ footer{background:#120C05;padding:64px 6% 28px;color:#C9B48A}
   </nav>
   <div class="header-cta">
     <div class="header-social">
-      <a href="https://whatsapp.com/channel/0029VbCAlfx8KMqe9GRUS63E" target="_blank" rel="noopener" title="WhatsApp Channel"><svg class="icon" viewBox="0 0 24 24"><use href="#i-chat"/></svg></a>
-      <a href="https://www.facebook.com/profile.php?id=61579285502336&amp;mibextid=ZbWKwL" target="_blank" rel="noopener" title="Facebook"><svg class="icon" viewBox="0 0 266.022435 511.511040" fill="currentColor" stroke="none"><g transform="translate(-123.000000,511.511040) scale(0.100000,-0.100000)"><path d="M2980 5106 c-447 -70 -738 -298 -881 -688 -67 -181 -72 -226 -76 -720 l-4 -448 -395 0 -394 0 0 -455 0 -455 393 -2 392 -3 3 -1167 2 -1168 470 0 470 0 0 1170 0 1170 390 0 c215 0 390 1 390 3 27 182 116 894 113 900 -2 4 -204 7 -449 7 l-445 0 3 373 c3 364 4 373 27 431 47 117 145 187 293 206 40 5 193 10 341 10 l267 0 -2 408 -3 407 -130 12 c-213 19 -675 25 -775 9z"/></g></svg></a>
-      <a href="https://www.instagram.com/roshimoves?igsh=Z3h1bnpzcWxtMG9l" target="_blank" rel="noopener" title="Instagram"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1"/></svg></a>
+      <a href="https://whatsapp.com/channel/0029VbCAlfx8KMqe9GRUS63E" target="_blank" rel="noopener" title="WhatsApp Channel"><svg class="icon" viewBox="0 0 24 24"><use href="#i-whatsapp"/></svg></a>
+      <a href="https://www.facebook.com/profile.php?id=61579285502336&amp;mibextid=ZbWKwL" target="_blank" rel="noopener" title="Facebook"><svg class="icon" viewBox="0 0 24 24"><use href="#i-facebook"/></svg></a>
+      <a href="https://www.instagram.com/roshimoves?igsh=Z3h1bnpzcWxtMG9l" target="_blank" rel="noopener" title="Instagram"><svg class="icon" viewBox="0 0 24 24"><use href="#i-instagram"/></svg></a>
     </div>
     <a href="https://chat.whatsapp.com/KmwdYAfx3qX6Je1ucWCltK?s=cl&amp;p=a&amp;ilr=1" target="_blank" rel="noopener" class="btn btn-green btn-sm">
-      <svg class="icon" viewBox="0 0 24 24"><use href="#i-chat"/></svg>
+      <svg class="icon" viewBox="0 0 24 24"><use href="#i-whatsapp"/></svg>
       Join WhatsApp
     </a>
     <a href="tel:+918290043074" class="btn btn-outline btn-sm">
@@ -459,6 +576,7 @@ footer{background:#120C05;padding:64px 6% 28px;color:#C9B48A}
 </header>
 
 <div class="mob-nav" id="mobNav">
+  <a href="#booking">Book a Load</a>
   <a href="#join-network">Join Network</a>
   <a href="#services">Services</a>
   <a href="#routes">Active Routes</a>
@@ -469,77 +587,163 @@ footer{background:#120C05;padding:64px 6% 28px;color:#C9B48A}
   <a href="https://chat.whatsapp.com/LZMLRR52Fcy7bYPkroDcyj?s=cl&amp;p=a&amp;ilr=1" target="_blank" rel="noopener" class="btn btn-outline btn-block">Join WhatsApp Group</a>
   <a href="tel:+918290043074" class="btn btn-gold btn-block">Call: +91 8290043074</a>
   <div class="mob-social">
-    <a href="https://whatsapp.com/channel/0029VbCAlfx8KMqe9GRUS63E" target="_blank" rel="noopener" title="WhatsApp Channel"><svg class="icon" viewBox="0 0 24 24"><use href="#i-chat"/></svg></a>
-    <a href="https://www.facebook.com/profile.php?id=61579285502336&amp;mibextid=ZbWKwL" target="_blank" rel="noopener" title="Facebook"><svg class="icon" viewBox="0 0 266.022435 511.511040" fill="currentColor" stroke="none"><g transform="translate(-123.000000,511.511040) scale(0.100000,-0.100000)"><path d="M2980 5106 c-447 -70 -738 -298 -881 -688 -67 -181 -72 -226 -76 -720 l-4 -448 -395 0 -394 0 0 -455 0 -455 393 -2 392 -3 3 -1167 2 -1168 470 0 470 0 0 1170 0 1170 390 0 c215 0 390 1 390 3 27 182 116 894 113 900 -2 4 -204 7 -449 7 l-445 0 3 373 c3 364 4 373 27 431 47 117 145 187 293 206 40 5 193 10 341 10 l267 0 -2 408 -3 407 -130 12 c-213 19 -675 25 -775 9z"/></g></svg></a>
-    <a href="https://www.instagram.com/roshimoves?igsh=Z3h1bnpzcWxtMG9l" target="_blank" rel="noopener" title="Instagram"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1"/></svg></a>
+    <a href="https://whatsapp.com/channel/0029VbCAlfx8KMqe9GRUS63E" target="_blank" rel="noopener" title="WhatsApp Channel"><svg class="icon" viewBox="0 0 24 24"><use href="#i-whatsapp"/></svg></a>
+    <a href="https://www.facebook.com/profile.php?id=61579285502336&amp;mibextid=ZbWKwL" target="_blank" rel="noopener" title="Facebook"><svg class="icon" viewBox="0 0 24 24"><use href="#i-facebook"/></svg></a>
+    <a href="https://www.instagram.com/roshimoves?igsh=Z3h1bnpzcWxtMG9l" target="_blank" rel="noopener" title="Instagram"><svg class="icon" viewBox="0 0 24 24"><use href="#i-instagram"/></svg></a>
   </div>
 </div>
 
-<!-- ===================== HERO ===================== -->
+<!-- ===================== HERO / BOOKING ===================== -->
 <section id="hero">
-  <div class="hero-grid-bg"></div>
-  <div class="hero-glow"></div>
-  <div class="hero-inner">
-    <div class="hero-copy">
-      <div class="hero-badge"><span class="badge-dot"></span> Pan India Transport Network &mdash; Live</div>
-      <h1>Every Mile,<br>A <span class="acc">Signature.</span></h1>
-      <p class="hero-desc">Roshi Transport Corporation connects fleet owners, drivers, transporters and businesses across India with reliable freight forwarding, daily load availability, and end-to-end logistics support &mdash; built on three decades of trust.</p>
-      <div class="hero-audience">
-        <span class="audience-chip">Fleet Owners</span>
-        <span class="audience-chip">Drivers</span>
-        <span class="audience-chip">Transporters</span>
-        <span class="audience-chip">Load Providers</span>
-        <span class="audience-chip">Businesses</span>
-        <span class="audience-chip">Manufacturers</span>
-      </div>
-      <div class="hero-ctas">
-        <a href="https://chat.whatsapp.com/KmwdYAfx3qX6Je1ucWCltK?s=cl&amp;p=a&amp;ilr=1" target="_blank" rel="noopener" class="btn btn-green btn-lg">
-          <svg class="icon" viewBox="0 0 24 24"><use href="#i-chat"/></svg>
-          Join WhatsApp Community
-        </a>
-        <a href="tel:+918290043074" class="btn btn-outline btn-lg">
-          <svg class="icon" viewBox="0 0 24 24"><use href="#i-phone"/></svg>
-          Call Now: 8290043074
-        </a>
-      </div>
-      <div class="hero-trust">
-        <div class="trust-item"><svg class="icon" viewBox="0 0 24 24"><use href="#i-shield-check"/></svg> 30+ Years Experience</div>
-        <div class="trust-item"><svg class="icon" viewBox="0 0 24 24"><use href="#i-globe"/></svg> 25+ Cities Connected</div>
-        <div class="trust-item"><svg class="icon" viewBox="0 0 24 24"><use href="#i-users"/></svg> Verified Fleet Partners</div>
-      </div>
+  <div class="bh-inner">
+
+    <div class="bh-copy">
+      <span class="label">Freight Booking</span>
+      <h1>Book a Truck<br><span class="acc">in Minutes.</span></h1>
+      <p class="bh-desc">Share your route and material. A verified vehicle and a clear rate come back to you on WhatsApp.</p>
+      <dl class="bh-facts">
+        <div><dt>30+</dt><dd>Years in freight</dd></div>
+        <div><dt>25+</dt><dd>Cities connected</dd></div>
+        <div><dt>Verified</dt><dd>Fleet partners</dd></div>
+      </dl>
+      <p class="bh-call">Prefer to talk? <a href="tel:+918290043074">+91 82900 43074</a></p>
     </div>
-    <div class="hero-visual reveal in">
-      <div class="visual-card">
-        <div class="visual-head">
-          <span class="visual-title">Our WhatsApp Network</span>
-          <span class="live-tag"><span class="badge-dot" style="background:#16A34A"></span> ACTIVE</span>
-        </div>
-        <div class="mini-route">
-          <div class="icon-box"><svg class="icon" viewBox="0 0 24 24"><use href="#i-users"/></svg></div>
-          <div class="mini-route-body">
-            <div class="mini-route-route">WhatsApp Community</div>
-            <div class="mini-route-meta">Discussions &middot; Networking &middot; Updates</div>
+
+    <div class="bh-card" id="booking">
+      <form id="bookingForm" novalidate autocomplete="on">
+
+        <fieldset class="bh-group">
+          <legend><span class="bh-legend-t"><span class="bh-step">1</span>Route</span> <button type="button" class="bh-link" id="swapBtn">Swap points</button></legend>
+          <p class="bh-sub">Pick a city from the list. If yours is not listed, choose &ldquo;Other city&rdquo; and type it.</p>
+          <div class="bh-grid">
+            <div class="field" data-field="from">
+              <label for="bkFromSel">Loading point <span class="req">*</span></label>
+              <div class="city-wrap" id="wrapFrom">
+                <select id="bkFromSel" class="city-pick" aria-label="Loading point"></select>
+                <input type="text" id="bkFrom" name="from" class="city-type" placeholder="Type city or town" autocomplete="off" maxlength="80" aria-label="Loading point (typed)">
+              </div>
+              <button type="button" class="city-back" id="backFrom">Choose from list instead</button>
+              <small class="err">Enter the loading point.</small>
+            </div>
+            <div class="field" data-field="to">
+              <label for="bkToSel">Unloading point <span class="req">*</span></label>
+              <div class="city-wrap" id="wrapTo">
+                <select id="bkToSel" class="city-pick" aria-label="Unloading point"></select>
+                <input type="text" id="bkTo" name="to" class="city-type" placeholder="Type city or town" autocomplete="off" maxlength="80" aria-label="Unloading point (typed)">
+              </div>
+              <button type="button" class="city-back" id="backTo">Choose from list instead</button>
+              <small class="err">Enter the unloading point.</small>
+            </div>
           </div>
-          <span class="mini-route-status status-open">Join</span>
-        </div>
-        <div class="mini-route">
-          <div class="icon-box"><svg class="icon" viewBox="0 0 24 24"><use href="#i-truck"/></svg></div>
-          <div class="mini-route-body">
-            <div class="mini-route-route">WhatsApp Group</div>
-            <div class="mini-route-meta">Daily Loads &middot; Vehicle Availability</div>
+        </fieldset>
+
+        <fieldset class="bh-group">
+          <legend><span class="bh-legend-t"><span class="bh-step">2</span>Load details</span></legend>
+          <div class="bh-grid">
+            <div class="field full" data-field="material">
+              <label for="bkMaterial">Material <span class="req">*</span></label>
+              <select id="bkMaterial" name="material">
+                <option value="">Select material</option>
+                  <option value="Fabric / Textile">Fabric / Textile</option>
+                  <option value="Metal / Steel">Metal / Steel</option>
+                  <option value="Chemicals">Chemicals</option>
+                  <option value="Marble / Stone">Marble / Stone</option>
+                  <option value="FMCG / Packaged Goods">FMCG / Packaged Goods</option>
+                  <option value="Industrial / Machinery">Industrial / Machinery</option>
+                  <option value="Auto Parts">Auto Parts</option>
+                  <option value="Building Material">Building Material</option>
+                  <option value="Agri / Food Grains">Agri / Food Grains</option>
+                  <option value="Electronics / Appliances">Electronics / Appliances</option>
+                  <option value="Furniture">Furniture</option>
+                  <option value="Plastic / Rubber">Plastic / Rubber</option>
+                  <option value="Paper / Packaging">Paper / Packaging</option>
+                  <option value="Other">Other</option>
+              </select>
+              <input type="text" id="bkMatOther" class="mat-other" placeholder="Describe the material" maxlength="60" aria-label="Other material">
+              <p class="hint warn" id="chemHint" hidden>Hazardous or flammable chemicals? Mention it under Special request so we assign a permitted vehicle.</p>
+              <small class="err" id="matErr">Select the material type.</small>
+            </div>
+            <div class="field" data-field="vehicle">
+              <label for="bkVehicle">Vehicle type</label>
+              <select id="bkVehicle" name="vehicle">
+                <option value="">Not sure &ndash; suggest for me</option>
+                <option>Open Body Truck</option>
+                <option>Closed Body / Container</option>
+                <option>Trailer / Multi-Axle</option>
+                <option>Tanker</option>
+                <option>Mini Truck / Tata Ace</option>
+                <option>Part Load (LTL)</option>
+              </select>
+            </div>
+            <div class="field" data-field="date">
+              <label for="bkDate">Loading date</label>
+              <input type="date" id="bkDate" name="date">
+              <small class="err">Date can't be in the past.</small>
+            </div>
+            <div class="field" data-field="weight">
+              <label for="bkWeight">Approx. weight <span class="opt">tons</span></label>
+              <input type="number" id="bkWeight" name="weight" min="0.1" max="100" step="0.1" inputmode="decimal" placeholder="e.g. 18">
+              <small class="err">Enter 0.1 to 100 tons.</small>
+            </div>
+            <div class="field" data-field="price">
+              <label for="bkPrice">Approx. price <span class="opt" id="priceWords"></span></label>
+              <div class="pfx-wrap"><span class="pfx">&#8377;</span><input type="text" id="bkPrice" name="price" inputmode="numeric" placeholder="e.g. 45,000" autocomplete="off"></div>
+            </div>
+            <div class="field full" data-field="note">
+              <label for="bkNote">Special request <span class="opt" id="noteCnt">0 / 400</span></label>
+              <textarea id="bkNote" name="note" maxlength="400" rows="2" placeholder="Fragile cargo, loading help, return load, timing"></textarea>
+            </div>
           </div>
-          <span class="mini-route-status status-open">Join</span>
-        </div>
-        <div class="mini-route">
-          <div class="icon-box"><svg class="icon" viewBox="0 0 24 24"><use href="#i-package"/></svg></div>
-          <div class="mini-route-body">
-            <div class="mini-route-route">WhatsApp Channel</div>
-            <div class="mini-route-meta">Official Announcements &middot; Updates</div>
+        </fieldset>
+
+        <fieldset class="bh-group">
+          <legend><span class="bh-legend-t"><span class="bh-step">3</span>Your contact</span></legend>
+          <div class="bh-grid">
+            <div class="field" data-field="name">
+              <label for="bkName">Your name <span class="req">*</span></label>
+              <input type="text" id="bkName" name="name" placeholder="Name or company" autocomplete="name" maxlength="60">
+              <small class="err">Enter your name.</small>
+            </div>
+            <div class="field" data-field="phone">
+              <label for="bkPhone">Mobile number <span class="req">*</span></label>
+              <div class="pfx-wrap ph"><span class="pfx">+91</span><input type="tel" id="bkPhone" name="phone" inputmode="numeric" placeholder="98765 43210" autocomplete="tel-national" maxlength="20"></div>
+              <small class="err">Enter a valid 10-digit mobile number.</small>
+            </div>
           </div>
-          <span class="mini-route-status status-open">Follow</span>
+        </fieldset>
+
+        <div class="bh-review" aria-label="WhatsApp message preview">
+          <div class="bh-review-h"><span><span class="bh-step">4</span>Review message</span><span>Live preview</span></div>
+          <div class="wa-phone">
+            <div class="wa-head"><span class="wa-av">R</span><div><b>Roshi Transport</b><small>business account</small></div></div>
+            <div class="wa-chat">
+              <span class="wa-day">Today</span>
+              <div class="wa-bubble">
+                <div class="wa-text" id="waPreview"></div>
+                <div class="wa-meta"><span id="waTime"></span>
+                  <svg viewBox="0 0 16 11" fill="none" stroke="#53BDEB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6l3 3 6.5-7.5M6 8.5l.7.5L13 1.5"/></svg>
+                </div>
+              </div>
+            </div>
+            <div class="wa-foot"><span>Type a message</span><i><svg viewBox="0 0 24 24"><path d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg></i></div>
+          </div>
         </div>
-      </div>
+
+        <button type="submit" class="bh-submit" id="sendBtn">Send Inquiry on WhatsApp</button>
+        <p class="bh-note">Opens WhatsApp with your details filled in. Press send there to confirm.</p>
+        <div class="bk-error" id="bkError" role="alert"></div>
+        <div class="bk-status" id="bkStatus" role="status">
+          <strong>Opening WhatsApp&hellip;</strong>
+          <p>Your inquiry is ready in the chat. Nothing opened? Use one of these.</p>
+          <div class="row">
+            <a id="waRetry" href="#" target="_blank" rel="noopener" class="bh-btn-sm">Open WhatsApp chat</a>
+            <button type="button" id="copyMsg" class="bh-btn-sm ghost"><span>Copy message</span></button>
+          </div>
+        </div>
+
+      </form>
     </div>
+
   </div>
 </section>
 
@@ -557,7 +761,7 @@ footer{background:#120C05;padding:64px 6% 28px;color:#C9B48A}
         <h3>WhatsApp Community</h3>
         <p>Join our open logistics community for discussions, networking and transport updates.</p>
         <a href="https://chat.whatsapp.com/KmwdYAfx3qX6Je1ucWCltK?s=cl&amp;p=a&amp;ilr=1" target="_blank" rel="noopener" class="btn btn-green btn-block">
-          <svg class="icon" viewBox="0 0 24 24"><use href="#i-chat"/></svg>
+          <svg class="icon" viewBox="0 0 24 24"><use href="#i-whatsapp"/></svg>
           Join Community
         </a>
       </div>
@@ -566,7 +770,7 @@ footer{background:#120C05;padding:64px 6% 28px;color:#C9B48A}
         <h3>WhatsApp Group</h3>
         <p>Receive daily transport updates, available vehicles and genuine business opportunities.</p>
         <a href="https://chat.whatsapp.com/LZMLRR52Fcy7bYPkroDcyj?s=cl&amp;p=a&amp;ilr=1" target="_blank" rel="noopener" class="btn btn-green btn-block">
-          <svg class="icon" viewBox="0 0 24 24"><use href="#i-chat"/></svg>
+          <svg class="icon" viewBox="0 0 24 24"><use href="#i-whatsapp"/></svg>
           Join Group
         </a>
       </div>
@@ -575,7 +779,7 @@ footer{background:#120C05;padding:64px 6% 28px;color:#C9B48A}
         <h3>WhatsApp Channel</h3>
         <p>Follow official announcements, important updates and daily logistics information.</p>
         <a href="https://whatsapp.com/channel/0029VbCAlfx8KMqe9GRUS63E" target="_blank" rel="noopener" class="btn btn-green btn-block">
-          <svg class="icon" viewBox="0 0 24 24"><use href="#i-chat"/></svg>
+          <svg class="icon" viewBox="0 0 24 24"><use href="#i-whatsapp"/></svg>
           Follow Channel
         </a>
       </div>
@@ -607,7 +811,7 @@ footer{background:#120C05;padding:64px 6% 28px;color:#C9B48A}
         <h2>Live Load Board <span style="color:var(--gold-light)">Launching Soon.</span></h2>
         <p>We're building a real-time transport exchange connecting fleet owners, drivers and load providers directly to our backend. Until then, our WhatsApp network is the fastest way to find and post loads.</p>
         <a href="https://chat.whatsapp.com/LZMLRR52Fcy7bYPkroDcyj?s=cl&amp;p=a&amp;ilr=1" target="_blank" rel="noopener" class="btn btn-green btn-lg">
-          <svg class="icon" viewBox="0 0 24 24"><use href="#i-chat"/></svg>
+          <svg class="icon" viewBox="0 0 24 24"><use href="#i-whatsapp"/></svg>
           Get Loads on WhatsApp
         </a>
       </div>
@@ -909,7 +1113,7 @@ footer{background:#120C05;padding:64px 6% 28px;color:#C9B48A}
     </div>
     <div class="social-grid">
       <a href="https://chat.whatsapp.com/KmwdYAfx3qX6Je1ucWCltK?s=cl&amp;p=a&amp;ilr=1" target="_blank" rel="noopener" class="social-card reveal">
-        <div class="social-icon si-wa"><svg class="icon" viewBox="0 0 24 24"><use href="#i-chat"/></svg></div>
+        <div class="social-icon si-wa"><svg class="icon" viewBox="0 0 24 24"><use href="#i-whatsapp"/></svg></div>
         <h4>WhatsApp Community</h4>
         <p>Join the community</p>
       </a>
@@ -924,12 +1128,12 @@ footer{background:#120C05;padding:64px 6% 28px;color:#C9B48A}
         <p>Follow the channel</p>
       </a>
       <a href="https://www.facebook.com/profile.php?id=61579285502336&amp;mibextid=ZbWKwL" target="_blank" rel="noopener" class="social-card reveal d3">
-        <div class="social-icon si-fb"><svg class="icon" viewBox="0 0 266.022435 511.511040" fill="currentColor" stroke="none"><g transform="translate(-123.000000,511.511040) scale(0.100000,-0.100000)"><path d="M2980 5106 c-447 -70 -738 -298 -881 -688 -67 -181 -72 -226 -76 -720 l-4 -448 -395 0 -394 0 0 -455 0 -455 393 -2 392 -3 3 -1167 2 -1168 470 0 470 0 0 1170 0 1170 390 0 c215 0 390 1 390 3 27 182 116 894 113 900 -2 4 -204 7 -449 7 l-445 0 3 373 c3 364 4 373 27 431 47 117 145 187 293 206 40 5 193 10 341 10 l267 0 -2 408 -3 407 -130 12 c-213 19 -675 25 -775 9z"/></g></svg></div>
+        <div class="social-icon si-fb"><svg class="icon" viewBox="0 0 24 24"><use href="#i-facebook"/></svg></div>
         <h4>Facebook</h4>
         <p>Follow our page</p>
       </a>
       <a href="https://www.instagram.com/roshimoves?igsh=Z3h1bnpzcWxtMG9l" target="_blank" rel="noopener" class="social-card reveal d4">
-        <div class="social-icon si-ig"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1"/></svg></div>
+        <div class="social-icon si-ig"><svg class="icon" viewBox="0 0 24 24"><use href="#i-instagram"/></svg></div>
         <h4>Instagram</h4>
         <p>Follow @roshimoves</p>
       </a>
@@ -945,8 +1149,9 @@ footer{background:#120C05;padding:64px 6% 28px;color:#C9B48A}
       <h2>Ready to Move <span class="acc">Your Cargo?</span></h2>
       <p class="lead">Whether you need a full truck load from Delhi to Gujarat, a return load from Maharashtra, or a reliable long-distance partner for regular commercial shipments &mdash; Roshi Transport is your call to make.</p>
       <div class="contact-ctas">
+        <a href="#booking" class="btn btn-call btn-lg">Book a Load</a>
         <a href="https://chat.whatsapp.com/KmwdYAfx3qX6Je1ucWCltK?s=cl&amp;p=a&amp;ilr=1" target="_blank" rel="noopener" class="btn btn-green btn-lg">
-          <svg class="icon" viewBox="0 0 24 24"><use href="#i-chat"/></svg>
+          <svg class="icon" viewBox="0 0 24 24"><use href="#i-whatsapp"/></svg>
           Join WhatsApp Community
         </a>
         <a href="tel:+918290043074" class="btn btn-call btn-lg">
@@ -987,14 +1192,15 @@ footer{background:#120C05;padding:64px 6% 28px;color:#C9B48A}
       <p class="ft-desc">Pan India logistics network connecting fleet owners, drivers, transporters and businesses since the 1990s.</p>
       <p class="ft-tagline">Every Mile, A Signature.</p>
       <div class="ft-social-row">
-        <a href="https://chat.whatsapp.com/KmwdYAfx3qX6Je1ucWCltK?s=cl&amp;p=a&amp;ilr=1" target="_blank" rel="noopener" class="soc" title="WhatsApp Community"><svg class="icon" viewBox="0 0 24 24"><use href="#i-chat"/></svg></a>
+        <a href="https://chat.whatsapp.com/KmwdYAfx3qX6Je1ucWCltK?s=cl&amp;p=a&amp;ilr=1" target="_blank" rel="noopener" class="soc" title="WhatsApp Community"><svg class="icon" viewBox="0 0 24 24"><use href="#i-whatsapp"/></svg></a>
         <a href="https://whatsapp.com/channel/0029VbCAlfx8KMqe9GRUS63E" target="_blank" rel="noopener" class="soc" title="WhatsApp Channel"><svg class="icon" viewBox="0 0 24 24"><use href="#i-package"/></svg></a>
-        <a href="https://www.facebook.com/profile.php?id=61579285502336&amp;mibextid=ZbWKwL" target="_blank" rel="noopener" class="soc" title="Facebook"><svg class="icon" viewBox="0 0 266.022435 511.511040" fill="currentColor" stroke="none"><g transform="translate(-123.000000,511.511040) scale(0.100000,-0.100000)"><path d="M2980 5106 c-447 -70 -738 -298 -881 -688 -67 -181 -72 -226 -76 -720 l-4 -448 -395 0 -394 0 0 -455 0 -455 393 -2 392 -3 3 -1167 2 -1168 470 0 470 0 0 1170 0 1170 390 0 c215 0 390 1 390 3 27 182 116 894 113 900 -2 4 -204 7 -449 7 l-445 0 3 373 c3 364 4 373 27 431 47 117 145 187 293 206 40 5 193 10 341 10 l267 0 -2 408 -3 407 -130 12 c-213 19 -675 25 -775 9z"/></g></svg></a>
-        <a href="https://www.instagram.com/roshimoves?igsh=Z3h1bnpzcWxtMG9l" target="_blank" rel="noopener" class="soc" title="Instagram"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1"/></svg></a>
+        <a href="https://www.facebook.com/profile.php?id=61579285502336&amp;mibextid=ZbWKwL" target="_blank" rel="noopener" class="soc" title="Facebook"><svg class="icon" viewBox="0 0 24 24"><use href="#i-facebook"/></svg></a>
+        <a href="https://www.instagram.com/roshimoves?igsh=Z3h1bnpzcWxtMG9l" target="_blank" rel="noopener" class="soc" title="Instagram"><svg class="icon" viewBox="0 0 24 24"><use href="#i-instagram"/></svg></a>
       </div>
     </div>
     <div class="ft-col">
       <h4>Quick Links</h4>
+      <a href="#booking">Book a Load</a>
       <a href="#join-network">Join Network</a>
       <a href="#services">Services</a>
       <a href="#routes">Active Routes</a>
@@ -1031,7 +1237,7 @@ footer{background:#120C05;padding:64px 6% 28px;color:#C9B48A}
     <svg class="icon" viewBox="0 0 24 24"><use href="#i-phone"/></svg>
   </a>
   <a href="https://chat.whatsapp.com/KmwdYAfx3qX6Je1ucWCltK?s=cl&amp;p=a&amp;ilr=1" target="_blank" rel="noopener" class="s-btn s-wa" title="Join WhatsApp Community">
-    <svg class="icon" viewBox="0 0 24 24"><use href="#i-chat"/></svg>
+    <svg class="icon" viewBox="0 0 24 24"><use href="#i-whatsapp"/></svg>
   </a>
 </div>
 
@@ -1083,6 +1289,206 @@ const counterIO = new IntersectionObserver((entries) => {
   });
 }, { threshold: 0.4 });
 counters.forEach(el => counterIO.observe(el));
+
+/* ===================== BOOKING -> WHATSAPP ===================== */
+(function () {
+  const WA_NUMBER = '918290043074';           // +91 82900 43074
+  const $ = (id) => document.getElementById(id);
+  const form = $('bookingForm');
+  if (!form) return;
+  const f = { from: $('bkFrom'), to: $('bkTo'), material: $('bkMaterial'), matOther: $('bkMatOther'), weight: $('bkWeight'),
+              vehicle: $('bkVehicle'), date: $('bkDate'), price: $('bkPrice'), name: $('bkName'), phone: $('bkPhone'), note: $('bkNote') };
+  const preview = $('waPreview');
+
+  /* city fields: ONE mode at a time. Either pick from the list (suggest) or type (Other city). Never both. */
+  const cities = [], seen = new Set();
+  document.querySelectorAll('.route-chip').forEach(c => {
+    const t = c.textContent.trim();
+    if (t && !seen.has(t)) { seen.add(t); cities.push(t); }
+  });
+  const cityFields = {};
+  function makeCity(key, input, sel, wrap, back) {
+    sel.innerHTML = '';
+    const mk = (v, label) => { const o = document.createElement('option'); o.value = v; o.textContent = label; sel.appendChild(o); };
+    mk('', 'Select city'); cities.forEach(c => mk(c, c)); mk('__other', 'Other city (type it)');
+    const api = {
+      typing: false,
+      setMode(typing) { api.typing = typing; wrap.classList.toggle('typing', typing); },
+      setValue(v) {
+        v = (v || '').trim();
+        if (!v) { sel.value = ''; input.value = ''; api.setMode(false); }
+        else if (cities.indexOf(v) > -1) { sel.value = v; input.value = v; api.setMode(false); }
+        else { sel.value = '__other'; input.value = v; api.setMode(true); }
+      },
+      focusEl() { (api.typing ? input : sel).focus({ preventScroll: true }); }
+    };
+    sel.addEventListener('change', () => {
+      if (sel.value === '__other') { input.value = ''; api.setMode(true); input.focus(); }
+      else { input.value = sel.value; }
+      update();
+    });
+    back.addEventListener('click', () => { api.setValue(''); sel.focus(); update(); });
+    api.setMode(false);
+    cityFields[key] = api;
+    return api;
+  }
+  const cityFrom = makeCity('from', f.from, $('bkFromSel'), $('wrapFrom'), $('backFrom'));
+  const cityTo = makeCity('to', f.to, $('bkToSel'), $('wrapTo'), $('backTo'));
+
+  /* date: no past dates */
+  const pad = (n) => String(n).padStart(2, '0');
+  const now = new Date();
+  const todayStr = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+  f.date.min = todayStr;
+
+  /* Indian rupee grouping: 12,34,567 */
+  const fmtINR = (d) => d ? Number(d).toLocaleString('en-IN') : '';
+  const trim2 = (x) => String(Math.round(x * 100) / 100);
+  function priceWords(n) {
+    if (n >= 1e7) return '\u2248 ' + trim2(n / 1e7) + ' Crore';
+    if (n >= 1e5) return '\u2248 ' + trim2(n / 1e5) + ' Lakh';
+    if (n >= 1e3) return '\u2248 ' + trim2(n / 1e3) + ' Thousand';
+    return '';
+  }
+  function applyPrice(raw) {
+    const digits = String(raw).replace(/\D/g, '').replace(/^0+/, '').slice(0, 9);
+    f.price.value = fmtINR(digits);
+    $('priceWords').textContent = priceWords(Number(digits));
+  }
+  f.price.addEventListener('input', () => {
+    const caret = f.price.selectionStart ?? f.price.value.length;
+    const digitsBefore = f.price.value.slice(0, caret).replace(/\D/g, '').length;
+    applyPrice(f.price.value);
+    let n = 0, pos = 0; const v = f.price.value;
+    while (pos < v.length && n < digitsBefore) { if (/\d/.test(v[pos])) n++; pos++; }
+    try { f.price.setSelectionRange(pos, pos); } catch (_) {}
+  });
+
+  /* phone: digits only, tolerate +91 / leading 0 */
+  function cleanPhone(raw) {
+    let d = String(raw).replace(/\D/g, '');
+    if (d.length > 10 && d.startsWith('91')) d = d.slice(2);
+    if (d.length === 11 && d.startsWith('0')) d = d.slice(1);
+    return d;
+  }
+  f.phone.addEventListener('input', () => {
+    const d = cleanPhone(f.phone.value).slice(0, 10);
+    f.phone.value = d.length > 5 ? d.slice(0, 5) + ' ' + d.slice(5) : d;
+  });
+
+  /* material select */
+  const selectedMaterial = () => f.material.value === 'Other' ? (f.matOther.value.trim() || 'Other') : f.material.value;
+  f.material.addEventListener('change', () => {
+    const other = f.material.value === 'Other';
+    f.matOther.classList.toggle('show', other);
+    $('chemHint').hidden = f.material.value !== 'Chemicals';
+    if (other) f.matOther.focus();
+  });
+  f.matOther.addEventListener('input', () => clearErr('material'));
+
+  $('swapBtn').addEventListener('click', () => {
+    const a = f.from.value, b = f.to.value;
+    cityFrom.setValue(b); cityTo.setValue(a);
+    clearErr('from'); clearErr('to'); update();
+  });
+  f.note.addEventListener('input', () => { $('noteCnt').textContent = f.note.value.length + ' / 400'; });
+
+  /* message (plain text, no emoji) */
+  const clean = (s) => String(s || '').replace(/\s+/g, ' ').trim();
+  function fmtDate(v) {
+    if (!v) return '';
+    const [y, m, d] = v.split('-').map(Number);
+    return new Date(y, m - 1, d).toLocaleDateString('en-IN', { day: '2-digit', month: 'short', year: 'numeric' });
+  }
+  const fmtPhone = (d) => d.length === 10 ? '+91 ' + d.slice(0, 5) + ' ' + d.slice(5) : (d ? '+91 ' + d : '');
+  function buildMessage(ph) {
+    const v = (x, alt) => x || alt;
+    const price = clean(f.price.value);
+    const note = f.note.value.trim().replace(/\s+/g, ' ');
+    return [
+      '*NEW LOAD INQUIRY* \u2014 Roshi Transport',
+      '',
+      '*Loading Point:* ' + v(clean(f.from.value), ph),
+      '*Unloading Point:* ' + v(clean(f.to.value), ph),
+      '*Material:* ' + v(selectedMaterial(), ph),
+      '*Weight:* ' + (f.weight.value ? f.weight.value + ' Tons' : 'Not specified'),
+      '*Vehicle:* ' + v(f.vehicle.value, 'Please suggest'),
+      '*Loading Date:* ' + v(fmtDate(f.date.value), 'Flexible'),
+      '*Approx. Price:* ' + (price ? '\u20B9' + price : 'To be discussed'),
+      '*Special Request:* ' + v(note, 'None'),
+      '',
+      '*Name:* ' + v(clean(f.name.value), ph),
+      '*Phone:* ' + v(fmtPhone(cleanPhone(f.phone.value)), ph),
+      '',
+      '_Sent from the Roshi Transport website_'
+    ].join('\n');
+  }
+  const waUrl = (msg) => 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(msg);
+  const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  function update() {
+    let html = esc(buildMessage('\u2014'));
+    html = html.replace(/\*([^*\n]+)\*/g, '<b>$1</b>').replace(/(^|\n)_([^_\n]+)_/g, '$1<i>$2</i>');
+    html = html.replace(/(\u2014)(?=\n|$)/g, '<span class="ph">\u2014</span>');
+    preview.innerHTML = html;
+    const t = new Date(); $('waTime').textContent = pad(t.getHours()) + ':' + pad(t.getMinutes());
+  }
+  form.addEventListener('input', update);
+  form.addEventListener('change', update);
+
+  /* validation */
+  const fieldEl = (k) => form.querySelector('[data-field="' + k + '"]');
+  const setErr = (k, on) => { const el = fieldEl(k); if (el) el.classList.toggle('invalid', on); };
+  function clearErr(k) { setErr(k, false); }
+  ['from', 'to', 'name', 'phone', 'weight', 'date', 'material'].forEach(k => {
+    fieldEl(k).querySelectorAll('input,select').forEach(inp => {
+      inp.addEventListener('input', () => clearErr(k));
+      inp.addEventListener('change', () => clearErr(k));
+    });
+  });
+  function validate() {
+    const bad = [];
+    const need = (k, ok) => { setErr(k, !ok); if (!ok) bad.push(k); };
+    need('from', clean(f.from.value).length >= 2);
+    need('to', clean(f.to.value).length >= 2);
+    need('material', !!f.material.value && (f.material.value !== 'Other' || f.matOther.value.trim().length >= 2));
+    const w = f.weight.value;
+    need('weight', w === '' || (Number(w) >= 0.1 && Number(w) <= 100));
+    need('date', !f.date.value || f.date.value >= todayStr);
+    need('name', clean(f.name.value).length >= 2);
+    need('phone', /^[6-9]\d{9}$/.test(cleanPhone(f.phone.value)));
+    return bad;
+  }
+  const focusMap = { from: { focus: (o) => cityFrom.focusEl() }, to: { focus: (o) => cityTo.focusEl() }, material: f.material, weight: f.weight, date: f.date, name: f.name, phone: f.phone };
+
+  /* submit -> WhatsApp chat */
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const err = $('bkError'); err.classList.remove('show');
+    const bad = validate();
+    if (bad.length) {
+      err.textContent = 'Please complete the highlighted field' + (bad.length > 1 ? 's' : '') + ' to continue.';
+      err.classList.add('show');
+      fieldEl(bad[0]).scrollIntoView({ behavior: 'smooth', block: 'center' });
+      setTimeout(() => focusMap[bad[0]].focus({ preventScroll: true }), 350);
+      return;
+    }
+    const url = waUrl(buildMessage(''));
+    $('waRetry').href = url;
+    $('bkStatus').classList.add('show');
+    const w = window.open(url, '_blank');            // inside the click handler, so popup rules allow it
+    if (w) { try { w.opener = null; } catch (_) {} }
+    else { window.location.href = url; }             // popup blocked -> same-tab redirect
+  });
+
+  $('copyMsg').addEventListener('click', async () => {
+    const msg = buildMessage(''), label = $('copyMsg').querySelector('span');
+    try { await navigator.clipboard.writeText(msg); }
+    catch (_) { const ta = document.createElement('textarea'); ta.value = msg; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch (__) {} ta.remove(); }
+    label.textContent = 'Copied'; setTimeout(() => label.textContent = 'Copy message', 1800);
+  });
+
+  update();
+})();
 
 </script>
 </body>
